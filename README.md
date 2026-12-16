@@ -98,7 +98,7 @@ Developed an analytics solution to evaluate USDA website traffic, user engagemen
 
 📧 **Email:** [kong127@purdue.edu](mailto:kong127@purdue.edu)
 
-💼 **LinkedIn:** [Connect with me](www.linkedin.com/in/wen-kong)
+💼 **LinkedIn:** [www.linkedin.com/in/wen-kong](www.linkedin.com/in/wen-kong)
 
 💻 **GitHub:** [wkong606-crypto](https://github.com/wkong606-crypto)
 
